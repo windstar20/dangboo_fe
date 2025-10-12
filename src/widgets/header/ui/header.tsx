@@ -1,5 +1,4 @@
 import Link from 'next/link';
-
 import { Avatar, AvatarFallback, AvatarImage } from '@/shared/ui/avatar';
 import { Button } from '@/shared/ui/button';
 import {
